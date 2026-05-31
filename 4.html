@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="contar()">Mostrar números</button>
+
+<p id="numeros"></p>
+
+<script>
+function contar() {
+    let resultado = "";
+
+    for (let i = 1; i <= 10; i++) {
+        resultado += i + " ";
+    }
+
+    document.getElementById("numeros").innerHTML = resultado;
+}
+</script>
+
+</body>
+</html>
